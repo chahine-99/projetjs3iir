@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Galerie d'Art BN</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">Galerie d'Art BN</div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="navbar" id="navbar">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="galerie.html" class="nav-link">Galerie</a>
+                <a href="artistes.html" class="nav-link">Artistes</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="featured">
+            <div class="container">
+                <h2>Contactez-Nous</h2>
+                <p style="text-align: center; font-size: 1rem; color: var(--text-light); max-width: 600px; margin: 0 auto 2rem;">
+                    Vous avez une question ou souhaitez collaborer avec nous ? Remplissez le formulaire ci-dessous et nous vous répondrons dans les plus brefs délais.
+                </p>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Nom</label>
+                        <input type="text" id="name" name="name" required>
+                        <div class="form-error"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                        <div class="form-error"></div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required></textarea>
+                        <div class="form-error"></div>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Envoyer</button>
+
+                    <div class="form-message" id="formMessage"></div>
+                </form>
+
+                <div style="margin-top: 3rem; padding: 2rem; background-color: var(--secondary-beige); border-radius: 4px; text-align: center;">
+                    <h3 style="color: var(--primary-dark); margin-bottom: 1rem;">Autres Moyens de Contact</h3>
+                    <p style="color: var(--text-light); margin-bottom: 0.5rem;"><strong>Email :</strong> contact@galeriebartbn.com</p>
+                    <p style="color: var(--text-light); margin-bottom: 0.5rem;"><strong>Téléphone :</strong> +212 6 91 93 88 12</p>
+                    <p style="color: var(--text-light);"><strong>Adresse :</strong> MASSIRA 1 TEMARA </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Galerie d'Art BN</h4>
+                    <p>L'élégance de l'art, en ligne.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="galerie.html">Galerie</a></li>
+                        <li><a href="artistes.html">Artistes</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Galerie d'Art BN. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

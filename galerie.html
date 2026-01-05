@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galerie - Galerie d'Art BN</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">Galerie d'Art BN</div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="navbar" id="navbar">
+                <a href="index.html" class="nav-link">Accueil</a>
+                <a href="galerie.html" class="nav-link active">Galerie</a>
+                <a href="artistes.html" class="nav-link">Artistes</a>
+                <a href="about.html" class="nav-link">À propos</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="featured">
+            <div class="container">
+                <h2>Notre Galerie</h2>
+                
+                <div class="filter-container">
+                    <button class="filter-btn active" data-filter="tous">Tous</button>
+                    <button class="filter-btn" data-filter="peinture">Peinture</button>
+                    <button class="filter-btn" data-filter="sculpture">Sculpture</button>
+                    <button class="filter-btn" data-filter="photographie">Photographie</button>
+                </div>
+
+                <div class="gallery-grid">
+
+    <div class="gallery-item" data-category="peinture">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=600&h=800&fit=crop" alt="Lumière d'Automne">
+        <div class="gallery-overlay">
+            <h3>Lumière d'Automne</h3>
+            <p>Marie Laurent · Huile sur toile</p>
+        </div>
+    </div>
+
+    <div class="gallery-item" data-category="peinture">
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=600&h=800&fit=crop" alt="Horizon Abstrait">
+        <div class="gallery-overlay">
+            <h3>Horizon Abstrait</h3>
+            <p>Claire Fontaine · Acrylique</p>
+        </div>
+    </div>
+
+    <div class="gallery-item" data-category="sculpture">
+        <img src="https://images.unsplash.com/photo-1544967082-d9d25d867d66?w=600&h=800&fit=crop" alt="Éclat de Bronze">
+        <div class="gallery-overlay">
+            <h3>Éclat de Bronze</h3>
+            <p>Jean-Pierre Moreau · Bronze</p>
+        </div>
+    </div>
+
+    <div class="gallery-item" data-category="photographie">
+        <img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=600&h=800&fit=crop" alt="Reflets Urbains">
+        <div class="gallery-overlay">
+            <h3>Reflets Urbains</h3>
+            <p>Sophie Dubois · Photographie</p>
+        </div>
+    </div>
+
+    <div class="gallery-item" data-category="peinture">
+        <img src="https://images.unsplash.com/photo-1549289524-06cf8837ace5?w=600&h=800&fit=crop" alt="Portrait en Bleu">
+        <div class="gallery-overlay">
+            <h3>Portrait en Bleu</h3>
+            <p>Marie Laurent · Huile sur toile</p>
+        </div>
+    </div>
+
+    <div class="gallery-item" data-category="sculpture">
+        <img src="https://images.unsplash.com/photo-1582555172866-f73bb12a2ab3?w=600&h=800&fit=crop" alt="Forme Organique">
+        <div class="gallery-overlay">
+            <h3>Forme Organique</h3>
+            <p>Jean-Pierre Moreau · Marbre</p>
+        </div>
+    </div>
+
+    <div class="gallery-item" data-category="photographie">
+        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=800&fit=crop" alt="Paysage Montagneux">
+        <div class="gallery-overlay">
+            <h3>Paysage Montagneux</h3>
+            <p>Sophie Dubois · Impression numérique</p>
+        </div>
+    </div>
+
+    <div class="gallery-item" data-category="peinture">
+        <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=600&h=800&fit=crop" alt="Nature Morte Moderne">
+        <div class="gallery-overlay">
+            <h3>Nature Morte Moderne</h3>
+            <p>Claire Fontaine · Technique mixte</p>
+        </div>
+    </div>
+
+    <div class="gallery-item" data-category="photographie">
+        <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=600&h=800&fit=crop" alt="Lumière de Tokyo">
+        <div class="gallery-overlay">
+            <h3>Lumière de Tokyo</h3>
+            <p>Sophie Dubois · Photographie urbaine</p>
+        </div>
+    </div>
+
+    <div class="gallery-item" data-category="photographie">
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&h=800&fit=crop" alt="Brume Matinale">
+        <div class="gallery-overlay">
+            <h3>Brume Matinale</h3>
+            <p>Sophie Dubois · Impression numérique</p>
+        </div>
+    </div>
+
+</div>
+
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">&times;</button>
+            <img class="lightbox-image" id="lightboxImage" src="/placeholder.svg" alt="Œuvre agrandie">
+            <button class="lightbox-prev" id="lightboxPrev">❮</button>
+            <button class="lightbox-next" id="lightboxNext">❯</button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Galerie d'Art BN</h4>
+                    <p>L'élégance de l'art, en ligne.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="galerie.html">Galerie</a></li>
+                        <li><a href="artistes.html">Artistes</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Légal</h4>
+                    <ul>
+                        <li><a href="#">Conditions d'utilisation</a></li>
+                        <li><a href="#">Politique de confidentialité</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Galerie d'Art BN. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
